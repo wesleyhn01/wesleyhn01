@@ -6,7 +6,7 @@ Software engineer working in C++, Java and embedded C.
 
 **Handheld Multi-Sensor People Detector** (C, C++, FreeRTOS, Embedded Linux)
 
-A handheld device that finds moving and stationary people by fusing two 60 GHz radars, a thermal camera and an IMU, with a real-time C++ Kalman tracker that detects stationary people by their breathing. Currently at 96% detection across 40 trials out to 5 m, with under 150 ms latency.
+A handheld device that finds moving and stationary people by fusing two 60 GHz radars, a thermal camera and an IMU, with a real-time C++ Kalman tracker that detects stationary people by their breathing. 
 
 *Public repo and technical write-up in progress.*
 
