@@ -2,8 +2,6 @@
 
 Software engineer working in C++, Java and embedded C.
 
-📫 contact@wesleyhnguyen.com
-
 ## In progress
 
 **Handheld Multi-Sensor People Detector** (C, C++, FreeRTOS, Embedded Linux)
