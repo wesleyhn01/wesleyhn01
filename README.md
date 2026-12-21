@@ -8,7 +8,7 @@ Software engineer working in C++, Java and embedded C.
 
 A handheld device that finds moving and stationary people by fusing two 60 GHz radars, a thermal camera and an IMU, with a real-time C++ Kalman tracker that detects stationary people by their breathing. 
 
-*Public repo and technical write-up in progress.*
+*Public repository and technical write-up in progress.*
 
 ## Open source contributions
 
